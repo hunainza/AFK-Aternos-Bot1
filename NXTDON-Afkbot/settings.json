@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
+    "ip": "BlueBerryMC-87pt.aternos.me:40583",
     "port": 63278,
     "version": "",
     "try-creative": false
